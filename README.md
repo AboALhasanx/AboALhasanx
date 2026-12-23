@@ -1,26 +1,63 @@
-### Abo Alhasan
+<p align="center">
+  <img src="assets/profile-banner.svg" alt="Abo Alhasan — Arabic-first software and developer tools" width="100%">
+</p>
 
-**MCS candidate, University of Wasit — I build Arabic-first developer tools and local-first software.**
+<p align="center">
+  <strong>Arabic-first software · RTL interfaces · local-first tools</strong><br>
+  MCS candidate at University of Wasit, Iraq
+</p>
 
-Most of my projects start from the same two complaints: everyday tools treat Arabic and right-to-left text as an afterthought, and they treat your data as theirs. So I build the version that doesn't.
-
----
-
-## Selected work
-
-- **[master-studio](https://github.com/AboALhasanx/master-studio)** — agent-native academic workspace: a full graduate semester of notes, quizzes, PDFs and spaced repetition, run end-to-end through chat. `Python` `Flask` `Playwright`
-- **[mcsquiz](https://github.com/AboALhasanx/mcsquiz)** — Arabic-first, RTL, offline-capable quiz PWA across six courses, with a content portal that ships new question banks without a redeploy. `JavaScript` `Supabase` `PWA`
-- **[washi](https://github.com/AboALhasanx/washi)** — local-first manuscript compositor: PDF → structured Markdown → semantic AST → print-quality Arabic vector PDF, with extraction and output on-device and optional OpenAI summarization. `TypeScript` `Takumi`
-- **[washi-publisher](https://github.com/AboALhasanx/washi-publisher)** — local-first Arabic/RTL publishing pipeline that turns structured Markdown into traceable, checksum-sealed educational packages and deterministic PDFs. `TypeScript` `Takumi`
-- **[free-router](https://github.com/AboALhasanx/free-router)** — self-hosted OpenAI-compatible gateway that fans out across free LLM providers, with health checks, failover and per-provider cooldown. `Python` `FastAPI`
-- **[smartqueuemanagement](https://github.com/AboALhasanx/smartqueuemanagement)** — Flutter client plus a FastAPI service that predicts queue waiting time by linear regression. `Flutter` `FastAPI` `scikit-learn`
-- **[rtl-direction-extension](https://github.com/AboALhasanx/rtl-direction-extension)** — developer-grade Manifest V3 inspector for direction and layout breakage in Arabic interfaces. `Chrome/Edge` `MV3`
-- **[x-offline-bookmarks](https://github.com/AboALhasanx/x-offline-bookmarks)** · **[x-bookmarks-exporter](https://github.com/AboALhasanx/x-bookmarks-exporter)** — archive X posts and threads into a local vault: an Expo app that reads them offline, and the browser extension that fills it. `JavaScript` `Expo SDK 57`
-- **[tech-radar](https://github.com/AboALhasanx/tech-radar)** ([live](https://aboalhasanx.github.io/tech-radar/) · [RSS](https://aboalhasanx.github.io/tech-radar/feed.xml)) — free, keyless trend discovery: public X posts via Google News, cross-checked against Hacker News, GitHub, Reddit and Mastodon, ranked and summarised in Arabic. `Python` `GitHub Actions`
+<p align="center">
+  <a href="#featured-work">Featured work</a> ·
+  <a href="#more-projects">More projects</a> ·
+  <a href="#how-i-build">How I build</a> ·
+  <a href="#currently">Currently</a>
+</p>
 
 ---
 
-## What I care about
+I build software that treats Arabic and right-to-left text as a first-class input, not a later patch — and that keeps data on the user's device where the workflow allows it.
+
+أبني أدوات تُعامل العربية واتجاه RTL كلغة أولى، وتفضّل العمل المحلي حين يناسب طبيعة المنتج.
+
+## Featured work
+
+### [MCSQuiz](https://github.com/AboALhasanx/mcsquiz)
+Arabic-first, RTL, offline-capable quiz PWA for six university courses, backed by a content portal that ships new question banks without a redeploy.
+
+`JavaScript` · `Supabase` · `PWA` — Education
+
+### [Washi Publisher](https://github.com/AboALhasanx/washi-publisher)
+Local-first Arabic/RTL publishing pipeline: turns structured Markdown manuscripts into traceable, checksum-sealed educational packages and deterministic PDFs.
+
+`TypeScript` · `Takumi` — Publishing
+
+### [Tech Radar](https://github.com/AboALhasanx/tech-radar) · [live radar](https://aboalhasanx.github.io/tech-radar/) · [RSS](https://aboalhasanx.github.io/tech-radar/feed.xml)
+Free, keyless discovery of what is actually moving in tech: public X posts via Google News, cross-checked against Hacker News, GitHub, Reddit and Mastodon, ranked and summarised in Arabic.
+
+`Python` · `GitHub Actions` — Automation
+
+---
+
+## More projects
+
+**Publishing & RTL**
+- [washi](https://github.com/AboALhasanx/washi) — local-first manuscript compositor: PDF → structured Markdown → semantic AST → print-quality Arabic vector PDF, with extraction and output on-device and optional OpenAI summarization. `TypeScript` `Takumi`
+- [rtl-direction-extension](https://github.com/AboALhasanx/rtl-direction-extension) — Manifest V3 inspector for direction and layout breakage in Arabic interfaces. `Chrome/Edge` `MV3`
+
+**Study & knowledge**
+- [master-studio](https://github.com/AboALhasanx/master-studio) — agent-native academic workspace: a full graduate semester of notes, quizzes, PDFs and spaced repetition, run end-to-end through chat. `Python` `Flask` `Playwright`
+
+**Developer infrastructure**
+- [free-router](https://github.com/AboALhasanx/free-router) — self-hosted OpenAI-compatible gateway that fans out across free LLM providers, with health checks, failover and per-provider cooldown. `Python` `FastAPI`
+
+**Everyday tools**
+- [smartqueuemanagement](https://github.com/AboALhasanx/smartqueuemanagement) — Flutter client plus a FastAPI service that predicts queue waiting time by linear regression. `Flutter` `FastAPI` `scikit-learn`
+- [x-offline-bookmarks](https://github.com/AboALhasanx/x-offline-bookmarks) · [x-bookmarks-exporter](https://github.com/AboALhasanx/x-bookmarks-exporter) — archive X posts and threads into a local vault: an Expo app that reads them offline, and the browser extension that fills it. `JavaScript` `Expo SDK 57`
+
+---
+
+## How I build
 
 - **Arabic-first interfaces** — RTL correctness, BiDi text, and Arabic typography inside generated PDFs, not as a later patch.
 - **Local-first architecture** — offline queues, on-device indexes, deterministic exports; data stays on your device unless a workflow explicitly calls an external service.
