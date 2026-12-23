@@ -65,8 +65,9 @@ Free, keyless discovery of what is actually moving in tech: public X posts via G
 
 ## Stack
 
-`TypeScript` `JavaScript` `Python` `Dart / Flutter` `HTML & CSS`
-`Expo · React Native` `Flask` `Supabase` `Playwright` `GitHub Actions`
+<p align="center">
+  <img src="assets/stack-grid.svg" alt="Stack: TypeScript, JavaScript, Python, Dart, Flutter, HTML5, CSS, Expo, React Native, Flask, Supabase, Playwright, GitHub Actions" width="100%">
+</p>
 
 ## Currently
 
